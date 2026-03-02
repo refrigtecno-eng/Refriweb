@@ -2,6 +2,7 @@ import { Snowflake, Phone, Mail, MapPin, Facebook, Instagram } from "lucide-reac
 import { Separator } from "../ui";
 import Image from "next/image";
 
+// Seccion de Contacto y Redes Sociales
 export function Contact() {
     return (
         <section id="contacto" className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#0a4a7a] via-[#0d5a8f] to-[#0ea5e9] text-white">
@@ -73,23 +74,23 @@ export function Contact() {
                                     <Phone className="w-6 h-6 mr-3" />
                                     LLAMAR AHORA
                                 </a>
-                                    <div className="flex flex-col items-center gap-4 pt-6 border-t border-white/10 mt-6">
-                                        <span className="text-blue-200/60 text-xs font-bold tracking-[0.2em] uppercase">Síguenos</span>
-                                        <a 
-                                            href="https://instagram.com/refrigtecnord" 
-                                            target="_blank" 
-                                            rel="noopener noreferrer" 
-                                            className="group flex items-center gap-4 p-2 pr-6 bg-white/5 rounded-full hover:bg-white/10 transition-all border border-white/10"
-                                        >
-                                            <div className="w-12 h-12 flex items-center justify-center bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] rounded-full shadow-lg group-hover:scale-110 transition-transform">
-                                                <Instagram className="w-6 h-6 text-white" />
-                                            </div>
-                                            <div className="flex flex-col items-start leading-none gap-1">
-                                                <span className="text-white font-bold text-lg group-hover:text-blue-300 transition-colors">@refrigtecnord</span>
-                                                <span className="text-blue-200/40 text-[10px] font-medium uppercase tracking-widest">Instagram</span>
-                                            </div>
-                                        </a>
-                                    </div>
+                                <div className="flex flex-col items-center gap-4 pt-6 border-t border-white/10 mt-6">
+                                    <span className="text-blue-200/60 text-xs font-bold tracking-[0.2em] uppercase">Síguenos</span>
+                                    <a
+                                        href="https://instagram.com/refrigtecnord"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="group flex items-center gap-4 p-2 pr-6 bg-white/5 rounded-full hover:bg-white/10 transition-all border border-white/10"
+                                    >
+                                        <div className="w-12 h-12 flex items-center justify-center bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] rounded-full shadow-lg group-hover:scale-110 transition-transform">
+                                            <Instagram className="w-6 h-6 text-white" />
+                                        </div>
+                                        <div className="flex flex-col items-start leading-none gap-1">
+                                            <span className="text-white font-bold text-lg group-hover:text-blue-300 transition-colors">@refrigtecnord</span>
+                                            <span className="text-blue-200/40 text-[10px] font-medium uppercase tracking-widest">Instagram</span>
+                                        </div>
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>

@@ -73,11 +73,23 @@ export function Contact() {
                                     <Phone className="w-6 h-6 mr-3" />
                                     LLAMAR AHORA
                                 </a>
-                                <div className="flex justify-center gap-8 pt-4">
-                                    <a href="https://instagram.com/refrigtecnord" target="_blank" rel="noopener noreferrer" className="p-3 bg-white/10 rounded-xl hover:bg-white/20 transition-all">
-                                        <Instagram className="w-6 h-6" />
-                                    </a>
-                                </div>
+                                    <div className="flex flex-col items-center gap-4 pt-6 border-t border-white/10 mt-6">
+                                        <span className="text-blue-200/60 text-xs font-bold tracking-[0.2em] uppercase">Síguenos</span>
+                                        <a 
+                                            href="https://instagram.com/refrigtecnord" 
+                                            target="_blank" 
+                                            rel="noopener noreferrer" 
+                                            className="group flex items-center gap-4 p-2 pr-6 bg-white/5 rounded-full hover:bg-white/10 transition-all border border-white/10"
+                                        >
+                                            <div className="w-12 h-12 flex items-center justify-center bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] rounded-full shadow-lg group-hover:scale-110 transition-transform">
+                                                <Instagram className="w-6 h-6 text-white" />
+                                            </div>
+                                            <div className="flex flex-col items-start leading-none gap-1">
+                                                <span className="text-white font-bold text-lg group-hover:text-blue-300 transition-colors">@refrigtecnord</span>
+                                                <span className="text-blue-200/40 text-[10px] font-medium uppercase tracking-widest">Instagram</span>
+                                            </div>
+                                        </a>
+                                    </div>
                             </div>
                         </div>
                     </div>
